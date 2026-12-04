@@ -25,7 +25,7 @@
     },
     "require": {
         "php": "^8.2",
-        "dicebear/core": "^10.7",
+        "dicebear/core": "^11.0",
         "dicebear/styles": "^10.6",
         "filament/filament": "^3.0 || ^4.0 || ^5.0",
         "spatie/laravel-package-tools": "^1.15",
